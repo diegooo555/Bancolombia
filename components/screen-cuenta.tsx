@@ -9,6 +9,57 @@ const tabs = ["Detalles", "Movimientos", "Plan"]
 
 const movimientos = [
 
+  { fecha: "07 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 11.000", cents: ",00", ingreso: false },
+  { fecha: "07 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 80.000", cents: ",00", ingreso: false },
+  { fecha: "07 DIC 2026", desc: "PAGO DE PROV SABANALAC SAS", monto: "+$ 3.815.432", cents: ",30", ingreso: true },
+  { fecha: "07 DIC 2026", desc: "PAGO PSE ASOCIACION QUEBRADA", monto: "-$ 39.400", cents: ",00", ingreso: false },
+  { fecha: "07 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 19.000", cents: ",00", ingreso: false },
+  { fecha: "07 DIC 2026", desc: "PAGO PSE RED VITAL PAIPA SA", monto: "-$ 30.900", cents: ",00", ingreso: false },
+  { fecha: "07 DIC 2026", desc: "PAGO PSE ASOCIACION QUEBRADA", monto: "-$ 25.000", cents: ",00", ingreso: false },
+  { fecha: "07 DIC 2026", desc: "TRANSFERENCIA A DIEGO ARMANDO", monto: "-$ 120.000", cents: ",00", ingreso: false },
+  { fecha: "06 DIC 2026", desc: "COMPRA EN SUPERMERCADO", monto: "-$ 86.450", cents: ",00", ingreso: false },
+  { fecha: "06 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 45.000", cents: ",00", ingreso: false },
+  { fecha: "06 DIC 2026", desc: "PAGO SERVICIO DE INTERNET", monto: "-$ 89.900", cents: ",00", ingreso: false },
+  { fecha: "05 DIC 2026", desc: "RETIRO EN CAJERO", monto: "-$ 200.000", cents: ",00", ingreso: false },
+  { fecha: "05 DIC 2026", desc: "TRANSFERENCIA RECIBIDA", monto: "+$ 250.000", cents: ",00", ingreso: true },
+  { fecha: "04 DIC 2026", desc: "PAGO PSE SERVICIOS PUBLICOS", monto: "-$ 112.300", cents: ",00", ingreso: false },
+  { fecha: "04 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 32.000", cents: ",00", ingreso: false },
+  { fecha: "03 DIC 2026", desc: "COMPRA EN FARMACIA", monto: "-$ 28.700", cents: ",00", ingreso: false },
+  { fecha: "03 DIC 2026", desc: "TRANSFERENCIA A JUAN PEREZ", monto: "-$ 75.000", cents: ",00", ingreso: false },
+  { fecha: "02 DIC 2026", desc: "PAGO DE PROV SABANALAC SAS", monto: "+$ 1.250.000", cents: ",00", ingreso: true },
+  { fecha: "02 DIC 2026", desc: "PAGO PSE EDUCACION", monto: "-$ 320.000", cents: ",00", ingreso: false },
+  { fecha: "01 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 55.000", cents: ",00", ingreso: false },
+  { fecha: "30 NOV 2026", desc: "COMPRA EN RESTAURANTE", monto: "-$ 64.800", cents: ",00", ingreso: false },
+  { fecha: "29 NOV 2026", desc: "TRANSFERENCIA RECIBIDA", monto: "+$ 180.000", cents: ",00", ingreso: true },
+  { fecha: "28 NOV 2026", desc: "PAGO PSE ASOCIACION QUEBRADA", monto: "-$ 25.000", cents: ",00", ingreso: false },
+  { fecha: "27 NOV 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 15.000", cents: ",00", ingreso: false },
+  { fecha: "26 NOV 2026", desc: "COMPRA EN TIENDA", monto: "-$ 42.500", cents: ",00", ingreso: false },
+  { fecha: "25 NOV 2026", desc: "PAGO DE PROV SABANALAC SAS", monto: "+$ 980.000", cents: ",00", ingreso: true },
+  { fecha: "24 NOV 2026", desc: "PAGO PSE SERVICIO DE AGUA", monto: "-$ 48.600", cents: ",00", ingreso: false },
+  { fecha: "23 NOV 2026", desc: "TRANSFERENCIA A MARIA GOMEZ", monto: "-$ 90.000", cents: ",00", ingreso: false },
+  { fecha: "22 NOV 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 23.000", cents: ",00", ingreso: false },
+  { fecha: "21 NOV 2026", desc: "PAGO PSE ASOCIACION QUEBRADA", monto: "-$ 39.400", cents: ",00", ingreso: false },
+  { fecha: "20 NOV 2026", desc: "COMPRA EN SUPERMERCADO", monto: "-$ 135.200", cents: ",00", ingreso: false },
+  { fecha: "19 NOV 2026", desc: "TRANSFERENCIA RECIBIDA", monto: "+$ 320.000", cents: ",00", ingreso: true },
+  { fecha: "18 NOV 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 18.000", cents: ",00", ingreso: false },
+  { fecha: "17 NOV 2026", desc: "PAGO PSE RED VITAL PAIPA SA", monto: "-$ 30.900", cents: ",00", ingreso: false },
+  { fecha: "16 NOV 2026", desc: "PAGO DE PROV SABANALAC SAS", monto: "+$ 1.100.000", cents: ",00", ingreso: true },
+  { fecha: "15 NOV 2026", desc: "RETIRO EN CAJERO", monto: "-$ 100.000", cents: ",00", ingreso: false },
+  { fecha: "14 NOV 2026", desc: "PAGO PSE ASOCIACION QUEBRADA", monto: "-$ 25.000", cents: ",00", ingreso: false },
+  { fecha: "13 NOV 2026", desc: "TRANSFERENCIA A DIEGO ARMANDO", monto: "-$ 60.000", cents: ",00", ingreso: false },
+  { fecha: "12 NOV 2026", desc: "COMPRA EN FARMACIA", monto: "-$ 19.800", cents: ",00", ingreso: false },
+  { fecha: "11 NOV 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 27.000", cents: ",00", ingreso: false },
+
+  { fecha: "05 OCT 2026", desc: "PAGO DE PROV SABANALAC SAS", monto: "+$ 3.684.700", cents: ",00", ingreso: true },
+
+  { fecha: "05 OCT 2026", desc: "TRANSFERENCIA SUCURSAL BANCOLOMBIA", monto: "-$ 150.000", cents: ",00", ingreso: false },
+
+  { fecha: "05 OCT 2026", desc: "TRANSFERENCIA SUCURSAL BANCOLOMBIA", monto: "-$ 150.000", cents: ",00", ingreso: false },
+
+  { fecha: "05 OCT 2026", desc: "RETIRO EN CORRESPONSAL", monto: "-$ 200.000", cents: ",00", ingreso: false },
+
+  { fecha: "05 OCT 2026", desc: "TRANSFERENCIA NEQUI", monto: "-$ 150.000", cents: ",00", ingreso: false },
+
   { fecha: "10 SEP 2026", desc: "PAGO ALIEXPRESS", monto: "-$ 15.000", cents: ",00", ingreso: false },
 
   { fecha: "10 SEP 2026", desc: "TRANSFERENCIA NEQUI", monto: "-$ 60.000", cents: ",00", ingreso: false },
@@ -68,7 +119,7 @@ export function ScreenCuenta({ onBack }: { onBack: () => void }) {
             <div className="text-right">
               <p className="text-muted-foreground">Saldo disponible</p>
               <p className="text-3xl font-light text-foreground">
-                $ 804.302<span className="text-xl">,53</span>
+                $ 1.470.000<span className="text-xl">,00</span>
               </p>
             </div>
           </div>
@@ -129,7 +180,7 @@ export function ScreenCuenta({ onBack }: { onBack: () => void }) {
             <Detail label="Número de cuenta" value="912 - 846779 - 57" />
             <Detail label="Titular" value="Maradona" />
             <Detail label="Estado" value="Activa" />
-            <Detail label="Saldo total" value="$ 804.302,53" />
+            <Detail label="Saldo total" value="$ 1.470.000,00" />
           </div>
         )}
 

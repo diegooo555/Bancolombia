@@ -27,6 +27,7 @@ export function ScreenDashboard({
 }) {
   return (
     <div className="flex min-h-full flex-col">
+      <p className="bg-amber-300 px-4 py-2 text-center text-xs font-bold uppercase tracking-wide text-black">Demo universitaria · datos simulados · no es un registro bancario real</p>
       <div className="relative flex-1 overflow-hidden">
         <DashboardRibbons />
 
@@ -75,7 +76,7 @@ export function ScreenDashboard({
               <div className="mt-4 text-right">
                 <p className="text-muted-foreground">Saldo disponible</p>
                 <p className="text-3xl font-light text-foreground">
-                  $ 804.302<span className="text-xl">,53</span>
+                  $ 1.470.000<span className="text-xl">,00</span>
                 </p>
               </div>
               <button
