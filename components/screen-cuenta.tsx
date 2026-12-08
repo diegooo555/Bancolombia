@@ -9,8 +9,8 @@ const tabs = ["Detalles", "Movimientos", "Plan"]
 
 const movimientos = [
 
-  { fecha: "07 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 11.000", cents: ",00", ingreso: false },
-  { fecha: "07 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 80.000", cents: ",00", ingreso: false },
+  { fecha: "08 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 1.380.000", cents: ",00", ingreso: false },
+  { fecha: "07 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 400.000", cents: ",00", ingreso: false },
   { fecha: "07 DIC 2026", desc: "PAGO DE PROV SABANALAC SAS", monto: "+$ 3.815.432", cents: ",30", ingreso: true },
   { fecha: "07 DIC 2026", desc: "PAGO PSE ASOCIACION QUEBRADA", monto: "-$ 39.400", cents: ",00", ingreso: false },
   { fecha: "07 DIC 2026", desc: "TRANSFERENCIAS A NEQUI", monto: "-$ 19.000", cents: ",00", ingreso: false },
