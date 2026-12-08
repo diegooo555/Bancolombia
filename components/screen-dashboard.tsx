@@ -27,7 +27,6 @@ export function ScreenDashboard({
 }) {
   return (
     <div className="flex min-h-full flex-col">
-      <p className="bg-amber-300 px-4 py-2 text-center text-xs font-bold uppercase tracking-wide text-black">Demo universitaria · datos simulados · no es un registro bancario real</p>
       <div className="relative flex-1 overflow-hidden">
         <DashboardRibbons />
 
