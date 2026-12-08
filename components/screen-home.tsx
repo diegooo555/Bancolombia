@@ -49,7 +49,7 @@ export function ScreenHome({
         </div>
 
         {/* greeting */}
-        <h1 className="relative px-6 pt-8 text-4xl font-medium text-foreground">Buenas noches</h1>
+        <h1 className="relative px-6 pt-8 text-4xl font-medium text-foreground">Buenas Tardes</h1>
 
         <div className="relative mt-5 flex items-center justify-end px-6">
           <button
